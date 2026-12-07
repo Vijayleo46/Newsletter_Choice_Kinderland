@@ -1,0 +1,6 @@
+{
+  "name": "Preparatory Post — The Choice School",
+  "description": "Inaugural Edition 1 (Academic Year 2026–27) digital editorial newsletter for The Choice School Preparatory Section, celebrating curiosity, creativity, and community.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
